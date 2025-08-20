@@ -1,0 +1,91 @@
+/* تنسيقات صفحة الرسائل */
+.list-group-item.unread {
+    background-color: rgba(var(--bs-primary-rgb), 0.1);
+    font-weight: bold;
+}
+
+.message-meta {
+    color: #6c757d;
+    margin-top: 10px;
+}
+
+.message-content {
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+/* تنسيقات للشاشات الصغيرة */
+@media (max-width: 767.98px) {
+    .message-header h4 {
+        font-size: 1.25rem;
+    }
+}
+
+/* تنسيقات للإشعارات */
+.notification-item {
+    border-left: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.notification-item.unread {
+    border-left-color: var(--bs-primary);
+    background-color: rgba(var(--bs-primary-rgb), 0.05);
+}
+
+.notification-item:hover {
+    background-color: rgba(var(--bs-primary-rgb), 0.1);
+}
+
+.notification-time {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+
+.notification-icon.info {
+    background-color: rgba(var(--bs-info-rgb), 0.2);
+    color: var(--bs-info);
+}
+
+.notification-icon.success {
+    background-color: rgba(var(--bs-success-rgb), 0.2);
+    color: var(--bs-success);
+}
+
+.notification-icon.warning {
+    background-color: rgba(var(--bs-warning-rgb), 0.2);
+    color: var(--bs-warning);
+}
+
+.notification-icon.danger {
+    background-color: rgba(var(--bs-danger-rgb), 0.2);
+    color: var(--bs-danger);
+}
+
+.notification-icon.message {
+    background-color: rgba(var(--bs-primary-rgb), 0.2);
+    color: var(--bs-primary);
+}
+
+/* تنسيقات عداد الإشعارات */
+.notifications-counter {
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.4rem;
+    min-width: 18px;
+    height: 18px;
+    line-height: 1;
+    text-align: center;
+    border-radius: 50%;
+}
